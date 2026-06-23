@@ -48,6 +48,8 @@ This project was created to practice:
 - RGB Color Generation
 - Dynamic UI Updates
 
+https://shekhar0067.github.io/Color-Pulse-Grid/
+
 Preview
 
 An interactive grid of four boxes where hovering and clicking create exciting random numbers and color-changing effects.
